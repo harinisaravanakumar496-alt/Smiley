@@ -120,3 +120,4 @@ EX-07
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
+
